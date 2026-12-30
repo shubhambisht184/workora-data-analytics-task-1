@@ -1,0 +1,17 @@
+Validation_Check,Invalid_Count,Status
+Exact Duplicate Rows,0,PASS
+Duplicate Customer IDs,0,PASS
+Invalid Customer IDs,0,PASS
+Missing Signup Dates,0,PASS
+Invalid Monthly Charges,0,PASS
+Negative Total Charges,0,PASS
+Invalid Tenure,0,PASS
+Invalid Support Tickets,0,PASS
+Invalid Data Usage,0,PASS
+Churned Without Churn Date,0,PASS
+Active Customer With Churn Date,0,PASS
+Invalid Churn Date Sequence,0,PASS
+Future Signup Dates,0,PASS
+Future Churn Dates,0,PASS
+Plan Price Mismatches,0,PASS
+Billing Total Mismatches,0,PASS

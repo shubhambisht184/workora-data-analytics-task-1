@@ -1,0 +1,47 @@
+Issue,Action,Rows_Affected,Reason
+Inconsistent column names,Standardized column names,4038,Maintain consistent and meaningful column headers
+Exact duplicated records,Removed exact copies,30,Prevent double counting of customers
+Missing placeholders in Gender,Converted to NaN,60,Consistent missing value representation
+Missing placeholders in AgeBand,Converted to NaN,15,Consistent missing value representation
+Missing placeholders in MonthlyChargeINR,Converted to NaN,25,Consistent missing value representation
+Missing placeholders in TotalChargesINR,Converted to NaN,291,Consistent missing value representation
+Missing placeholders in SupportTickets90d,Converted to NaN,40,Consistent missing value representation
+Missing placeholders in ChurnDate,Converted to NaN,3141,Consistent missing value representation
+Inconsistent values in City,Standardized categorical values,399,Maintain one spelling per category
+Inconsistent values in State,Standardized categorical values,400,Maintain one spelling per category
+Inconsistent values in Gender,Standardized categorical values,30,Maintain one spelling per category
+Inconsistent values in ContractType,Standardized categorical values,815,Maintain one spelling per category
+Inconsistent values in PaymentMethod,Standardized categorical values,413,Maintain one spelling per category
+Inconsistent values in PaperlessBilling,Standardized categorical values,0,Maintain one spelling per category
+Inconsistent values in StreamingAddOn,Standardized categorical values,157,Maintain one spelling per category
+Inconsistent values in Churned,Standardized categorical values,213,Maintain one spelling per category
+Inconsistent values in AgeBand,Standardized categorical values,0,Maintain one spelling per category
+Inconsistent values in Plan,Standardized categorical values,0,Maintain one spelling per category
+Inconsistent values in CustomerID,Standardized categorical values,0,Maintain one spelling per category
+Mixed date formats in SignupDate,Converted to datetime,1609,Maintain consistent date formats
+Mixed date formats in ChurnDate,Converted to datetime,0,Maintain consistent date formats
+Invalid signup dates,Set to blank and flagged,0,Date outside company operating period
+Invalid churn dates,Set to blank and flagged,0,Churn date must follow signup date
+Mixed currency formats in MonthlyChargeINR,Removed currency symbols and converted to numeric,607,Enable numerical calculations
+Mixed currency formats in TotalChargesINR,Removed currency symbols and converted to numeric,0,Enable numerical calculations
+Conflicting Customer IDs,Retained price-consistent record or first record,8,Ensure one record per customer
+Invalid customer tenure,Recalculated from dates where possible,5,Tenure must be between 0 and 47 months
+Monthly charge multiplied by 100,Divided by 100 when matching a valid plan charge,4,Correct monetary scaling error
+Invalid MonthlyChargeINR,Set to blank and flagged,0,Value outside believable range
+Invalid TenureMonths,Set to blank and flagged,0,Value outside believable range
+Invalid SupportTickets90d,Set to blank and flagged,0,Value outside believable range
+Invalid AvgMonthlyDataGB,Set to blank and flagged,3,Value outside believable range
+Negative total charges,Set to blank and flagged,0,Total charges cannot be negative
+Churned customers without churn date,Changed status to No when tenure matches export date,2,Tenure supports active customer status; assumption flagged
+Missing total charges for new customers,Filled with zero,279,Customers with zero tenure have not been billed
+Missing monthly charges,"Estimated from total charges, tenure and plan prices",21,Use billing evidence instead of mean or median
+Missing monthly charges for new monthly customers,Filled from official plan price,2,Month-to-month customers have no contract discount
+Remaining missing values in Gender,Retained as blank,60,Customer did not provide gender
+Remaining missing values in AgeBand,Retained as blank,15,Actual age group is unknown
+Remaining missing values in SupportTickets90d,Retained as blank,40,Actual ticket count is unknown
+Remaining missing values in TotalChargesINR,Retained as blank,12,Actual billing total is unavailable
+Remaining missing values in MonthlyChargeINR,Retained as blank,2,Insufficient evidence to estimate charge
+Remaining missing values in ChurnDate,Retained as blank,3137,Expected for active customers; review other blanks
+Remaining missing values in AvgMonthlyDataGB,Retained as blank,3,Actual data usage is unknown
+Plan price inconsistencies,Flagged for review,0,Actual charge could not be confirmed
+Billing total inconsistencies,Flagged for review,0,Total differs from expected billing range
